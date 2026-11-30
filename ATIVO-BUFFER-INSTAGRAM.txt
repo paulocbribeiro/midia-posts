@@ -1,0 +1,1 @@
+Instagram no Buffer ativado pelo Paulo em 30/11/2026. A tarefa das 8h10 agenda o post do Instagram (9h12) no Buffer enquanto este arquivo existir; o Story continua pelo Chrome. Para pausar, apague este arquivo.
